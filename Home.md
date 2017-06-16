@@ -1,1 +1,2 @@
-Welcome to Shiny Pigeon
+**Welcome!**
+We're team 3: Shiny Pigeon
